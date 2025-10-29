@@ -1,8 +1,8 @@
 <?php
-$name = "Umesh";
-$age = 20;
+$name = "umesh";
+$age = 22;
 $program = "BCSIT";
-echo"My name is $name, I am $age years old and I am studying $program";
+echo"My name is $name, I am $age years old and I am studying in $program";
 
 
 ?>
